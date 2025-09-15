@@ -1,0 +1,45 @@
+<?xml version="1.0"?>
+<info xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+	  xsi:noNamespaceSchemaLocation="https://apps.nextcloud.com/schema/apps/info.xsd">
+	<id>crudapp</id>
+	<name>C R U D App</name>
+	<summary>A simple Nextcloud app with CRUD API and database migration demo.</summary>
+	<description>## Giới thiệu
+Ứng dụng demo cho Nextcloud thể hiện cách:
+- Tạo một app và enable chạy được trong hệ thống.
+- Thực hiện migration để tạo bảng trong cơ sở dữ liệu.
+- Viết REST API CRUD cho bảng này theo chuẩn Nextcloud.
+
+## Tính năng chính
+- Tạo bảng ví dụ `books` thông qua migration.
+- CRUD API cho bảng:
+  - Create (POST)
+  - Read (GET)
+  - Update (PUT)
+  - Delete (DELETE)
+
+## Hướng dẫn cài đặt
+1. Clone repository:
+2. Copy folder vào thư mục `apps/` của Nextcloud.
+3. Enable app trong Admin Settings → Apps → Your App.
+4. Run migration:</description>
+	<version>1.0.0</version>
+	<licence>agpl</licence>
+	<author mail="nguyenhoangphong2311@gmail.com" homepage="">Nguyen Doan Hoang Phong</author>
+	<namespace>CRUDApp</namespace>
+	<category>customization</category>
+	<category>integration</category>
+	<bugs>https://github.com/Phong231103/NextCloudByPhong</bugs>
+	<dependencies>
+		<nextcloud min-version="29" max-version="32"/>
+	</dependencies>
+	<navigations>
+		<navigation>
+			<id>crudapp</id>
+			<name>C R U D App</name>
+			<route>crudapp.page.index</route>
+			<icon>app.svg</icon>
+			<type>link</type>
+		</navigation>
+	</navigations>
+</info>

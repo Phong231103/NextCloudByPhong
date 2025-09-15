@@ -1,0 +1,12 @@
+<?xml version="1.0"?>
+<info>
+    <id>crudapp</id>
+    <name>CRUD App</name>
+    <description>Simple CRUD App for tasks</description>
+    <version>0.0.1</version>
+    <license>AGPL</license>
+    <namespace>CRUDApp</namespace>
+    <dependencies>
+        <nextcloud min-version="25" max-version="30"/>
+    </dependencies>
+</info>
